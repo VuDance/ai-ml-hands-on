@@ -1,0 +1,4 @@
+matplotlib
+packaging
+scikit-learn
+pandas
